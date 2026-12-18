@@ -1,8 +1,6 @@
 ### Hi, I'm Kyu Park
 
-**Technical Account & Support Manager** based in **Geneva, Switzerland** — ITSM & Technical Operations, Atlassian JSM/Confluence, and workflow automation.
-
-Alongside my day job, I build personal AI automation tools and run hands-on local LLM and model–harness benchmarks.
+Based in **Geneva, Switzerland** — enterprise operations, workflow automation, and practical AI. I build personal AI automation tools and run hands-on benchmarks on local LLMs and coding agents.
 
 - **Website & Notes:** [kyu.co](https://kyu.co)
 - **AI Lab & Benchmarks:** [kyu.co/experiments](https://kyu.co/experiments/)
@@ -22,10 +20,10 @@ Alongside my day job, I build personal AI automation tools and run hands-on loca
 
 ---
 
-### Experience & Credentials
+### Background
 
-- **Aura Consortium** (Dec 2026 – Present · Geneva) — Technical Account & Support Manager: investigate platform and integration incidents, operate JSM service delivery workflows and SLA monitoring, and apply AI-assisted operational workflows across Jira, Confluence, Slack, and Microsoft 365.
-- **SOPHiA GENETICS** (Jun 2018 – Nov 2025 · Boston → Rolle) — *Support Specialist (Jun 2018) → Support Specialist Lead (Sep 2019), Services team (IT Operations & Customer Services) → Customer Services Operations Lead (Jan 2023)*: shared Jira & Confluence admin (~500 users initially, then Customer Services focus), JSM & Jira Assets configuration, Python/Jira REST API reporting (~80% manual effort reduction), automated follow-up workflows (~40% coordination effort reduction), 4+ years supporting ISO 13485 & ISO 27001 external audits, and Atlassian Rovo AI evaluation + practical AI usage guidance.
-- **Boston Children's Hospital** (May 2017 – May 2018 · Boston) — Bioinformatician: built genomic data processing pipelines in C++ and Python.
-- **Akamai Technologies** (Feb–Dec 2012 co-op · Cambridge, MA | Sep 2013–Mar 2014 · Seoul) — Technical Support Engineer: troubleshooting across enterprise logs, HTTP, DNS, and SSL/TLS.
-- **Credentials:** PeopleCert **ITIL 4 Foundation** · **B.S. Computer Science** (Wentworth Institute of Technology, 2016).
+- **Aura Consortium** (Dec 2026 – Present · Geneva) — Technical support, JSM operations, and AI-assisted workflows.
+- **SOPHiA GENETICS** (Jun 2018 – Nov 2025 · Boston → Rolle) — Customer Services & IT Operations, Jira/Confluence administration, Python automation, and ISO 13485 / ISO 27001 audit support.
+- **Boston Children's Hospital** (May 2017 – May 2018 · Boston) — Genomic data processing pipelines in C++ and Python.
+- **Akamai Technologies** (2012 · 2013–2014 · Cambridge & Seoul) — Technical support across HTTP, DNS, SSL/TLS, and enterprise logs.
+- **Education & Certification** — B.S. Computer Science (Wentworth Institute of Technology, 2016) · ITIL 4 Foundation (PeopleCert).
