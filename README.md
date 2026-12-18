@@ -1,25 +1,24 @@
 ### Hi, I'm Kyu Park
 
-**ITSM Operations Lead & Technical Account/Support Manager** based in **Geneva, Switzerland**, building governed AI tooling in Python.
+**Technical Account & Support Manager** based in **Geneva, Switzerland** — ITSM & Technical Operations, Atlassian JSM/Confluence, and workflow automation.
 
-I work in enterprise technical support and Atlassian Service Management (**JSM / Confluence**) operations. My independent open-source projects explore deterministic AI control planes, allowlisted runbook retrieval with clean refusal, and approval-gated **MCP** servers—guided by **"Why I Give AI Less Work"**.
+Alongside my day job, I build personal AI automation tools and run hands-on local LLM and model–harness benchmarks.
 
-- **Portfolio & Case Studies:** [kyu.co](https://kyu.co)
+- **Website & Notes:** [kyu.co](https://kyu.co)
 - **AI Lab & Benchmarks:** [kyu.co/experiments](https://kyu.co/experiments/)
 - **LinkedIn:** [linkedin.com/in/kyupark](https://www.linkedin.com/in/kyupark)
 - **Contact:** [park@kyu.co](mailto:park@kyu.co)
 
 ---
 
-### Independent Reference Architectures & Open Source
+### Selected Projects
 
-| Repository | Focus | Highlights |
+| Repository | Focus | Summary |
 |---|---|---|
-| [**`jira-ops-mcp-guard`**](https://github.com/kyupark/jira-ops-mcp-guard) | Enterprise MCP · JSON-RPC 2.0 | MCP `2025-06-18` stdio server separating 5 read-only RBAC tools (`untrusted_data` framing, SLA risk, stale-KB audit, Jira Assets CIs) from 2 write tools gated by single-use `jti` HMAC approvals, separation of duties (`approver ≠ requester`), Approved change-ticket checks, and trigger-protected hash-chained SQLite audit logs (synthetic store + standalone `/rest/api/3/search/jql` adapter). |
-| [**`itsm-ai-triage-governed`**](https://github.com/kyupark/itsm-ai-triage-governed) | JSM Control Plane · Evals | Deterministic control plane in front of a pluggable drafter (`TemplateDrafter` offline = `0` LLM calls; optional Claude adapter): CH/LI IBAN & secret redaction, content-derived JSM isolation policy, archive-excluding BM25 retrieval (`>= 2` original concepts), `kb_gaps.md`, and golden + held-out adversarial evaluations with documented limitations. |
-| [**`data-platform-support-runbook`**](https://github.com/kyupark/data-platform-support-runbook) | L1/L2 Support · SQL | Runnable synthetic data-platform incident demo with SQL freshness/reconciliation checks, Grafana-style dashboard spec, and structured Jira escalation packets. |
-| [**`session-vault`**](https://github.com/kyupark/session-vault) & [**`search-fusion`**](https://github.com/kyupark/search-fusion) | Personal AI Lab (MIT) | Utilities extracted from my personal Hermes setup (50+ active scheduled jobs): SQLite FTS5 archiving across agent transcripts and multi-provider search budget tracking. |
-| [**`geneva-bench-results`**](https://github.com/kyupark/geneva-bench-results) | Model–Harness Evals | Single-run model–harness visual/cost evaluations from the same brief in fresh VMs (interactive at [kyu.co/experiments](https://kyu.co/experiments/)). |
+| [**`session-vault`**](https://github.com/kyupark/session-vault) | Personal AI Lab (MIT) | Python CLI archiving and indexing AI agent transcripts in SQLite FTS5, extracted from my personal Hermes automation setup (50+ active scheduled jobs since Dec 2025). |
+| [**`search-fusion`**](https://github.com/kyupark/search-fusion) | Personal AI Lab (MIT) | Multi-provider search plugin merging Exa, TinyFish, and Brave results with fallback and request-budget tracking for selected providers. |
+| [**`geneva-bench-results`**](https://github.com/kyupark/geneva-bench-results) | Model–Harness Evals | Single-run model–harness visual/cost benchmarks from the same brief in fresh macOS VMs (interactive at [kyu.co/experiments](https://kyu.co/experiments/)). |
+| [**`opus-plans-deepseek-builds`**](https://github.com/kyupark/opus-plans-deepseek-builds) | Multi-Model Loop | Two-model coding workflow separating architectural review from execution ($2.45 vs $8.50 in one comparison). |
 
 ---
 
