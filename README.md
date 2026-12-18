@@ -1,6 +1,6 @@
 ### Hi, I'm Kyu Park
 
-**Corporate AI Systems & ITSM Platform Engineer** based in **Geneva, Switzerland** (Swiss Permit C).
+**Corporate AI Systems & ITSM Platform Engineer** based in **Geneva, Switzerland**.
 
 I design governed enterprise AI workflows, Atlassian Service Management (**JSM / Confluence / Rovo**) platforms, and approval-gated **MCP** integrations for regulated teams—guided by one rule: **"Why I Give AI Less Work"** (deterministic gates first, permission-aware RAG with clean refusals, internal-note-only defaults, and CI evaluations).
 
