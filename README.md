@@ -5,7 +5,6 @@ Based in **Geneva, Switzerland** — enterprise operations, workflow automation,
 - **Website & Notes:** [kyu.co](https://kyu.co)
 - **AI Lab & Benchmarks:** [kyu.co/experiments](https://kyu.co/experiments/)
 - **LinkedIn:** [linkedin.com/in/kyupark](https://www.linkedin.com/in/kyupark)
-- **Contact:** [park@kyu.co](mailto:park@kyu.co)
 
 ---
 
